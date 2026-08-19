@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ted_main.csv">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Introduction/ted_main.csv.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
